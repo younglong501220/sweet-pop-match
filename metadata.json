@@ -1,6 +1,5 @@
 {
-  "name": "Candy Match",
-  "description": "經典三消糖果益智遊戲，支援特殊條紋糖、彩虹炸彈、連鎖Combo與關卡挑戰。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "甜心消消 Sweet Pop",
+  "description": "原創消除益智遊戲，支援特殊條紋糖、彩光糖、連鎖反應與關卡目標。",
+  "requestFramePermissions": []
 }

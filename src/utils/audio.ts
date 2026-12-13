@@ -1,5 +1,5 @@
 /**
- * Audio synthesis engine for Candy Match using Web Audio API
+ * Audio synthesis engine for Sweet Pop using Web Audio API
  */
 
 class SoundEffects {
@@ -9,7 +9,7 @@ class SoundEffects {
   constructor() {
     // Read user preference if available
     try {
-      const saved = localStorage.getItem('candy_sound_muted');
+      const saved = (localStorage.getItem('sweetpop_sound_muted') ?? localStorage.getItem('candy_sound_muted'));
       if (saved !== null) {
         this.isMuted = saved === 'true';
       }
@@ -31,7 +31,7 @@ class SoundEffects {
   public toggleMute(): boolean {
     this.isMuted = !this.isMuted;
     try {
-      localStorage.setItem('candy_sound_muted', String(this.isMuted));
+      localStorage.setItem('sweetpop_sound_muted', String(this.isMuted));
     } catch {
       // Ignore
     }

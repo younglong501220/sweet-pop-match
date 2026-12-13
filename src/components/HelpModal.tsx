@@ -72,7 +72,7 @@ export const HelpModal: React.FC<HelpModalProps> = ({ isOpen, onClose }) => {
               <Sparkles className="w-5 h-5 text-yellow-300" />
             </div>
             <div>
-              <h4 className="font-black text-amber-800">彩虹炸彈（直線 5 顆連線）</h4>
+              <h4 className="font-black text-amber-800">彩光糖（直線 5 顆連線）</h4>
               <p className="text-stone-700 text-xs mt-0.5 leading-relaxed">
                 五顆同色連線生成！將它與任意相鄰糖果交換，會<strong>消除全場所有該顏色的糖果</strong>！
               </p>
@@ -84,8 +84,8 @@ export const HelpModal: React.FC<HelpModalProps> = ({ isOpen, onClose }) => {
             <h4 className="font-black text-amber-950 mb-1">🌟 特殊糖果互換絕招</h4>
             <ul className="list-disc list-inside text-xs text-amber-900 space-y-1">
               <li><strong>條紋 + 條紋</strong>：同時消滅整列與整行（十字大消除）！</li>
-              <li><strong>彩虹炸彈 + 條紋</strong>：場上同色糖果全部變成條紋糖並同時發射！</li>
-              <li><strong>彩虹炸彈 + 彩虹炸彈</strong>：全螢幕糖果全部消除！</li>
+              <li><strong>彩光糖 + 條紋</strong>：場上同色糖果全部變成條紋糖並同時發射！</li>
+              <li><strong>彩光糖 + 彩光糖</strong>：全螢幕糖果全部消除！</li>
             </ul>
           </div>
         </div>

@@ -103,7 +103,7 @@ export const LEVELS: LevelConfig[] = [
     title: '第三關：彩虹奇境',
     targetScore: 4200,
     moves: 20,
-    description: '五連成彩虹炸彈！交換任意糖果消除同色全部糖果。',
+    description: '五連成彩光糖！交換任意糖果消除同色全部糖果。',
     colorsCount: 6,
     starScores: [4200, 7000, 10000],
   },
@@ -132,5 +132,5 @@ export const COMBO_PRAISES = [
   { minCombo: 2, text: 'Tasty!', subtext: '美味可口', color: 'from-pink-500 to-rose-500' },
   { minCombo: 3, text: 'Delicious!', subtext: '風味絕佳', color: 'from-purple-500 to-indigo-500' },
   { minCombo: 4, text: 'Divine!', subtext: '妙不可言', color: 'from-cyan-400 to-blue-600' },
-  { minCombo: 5, text: 'Sugar Crush!', subtext: '糖果粉碎狂歡！', color: 'from-amber-300 via-rose-500 to-purple-600' },
+  { minCombo: 5, text: 'Sugar Burst!', subtext: '糖果爆裂狂歡！', color: 'from-amber-300 via-rose-500 to-purple-600' },
 ];

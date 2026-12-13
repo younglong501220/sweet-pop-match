@@ -24,8 +24,8 @@ export const BoosterBar: React.FC<BoosterBarProps> = ({
     },
     {
       type: 'color_bomb',
-      name: '彩虹生成',
-      desc: '將指定糖果變成彩虹球',
+      name: '彩光生成',
+      desc: '將指定糖果變成彩光糖',
       icon: <Sparkles className="w-5 h-5 text-amber-500" />,
     },
     {
@@ -43,7 +43,7 @@ export const BoosterBar: React.FC<BoosterBarProps> = ({
         <div className="mb-2 p-2 rounded-xl bg-amber-500 text-white flex items-center justify-between text-xs sm:text-sm font-bold shadow-md animate-pulse">
           <span>
             {activeBooster === 'hammer' && '請點選要消除的糖果 🔨'}
-            {activeBooster === 'color_bomb' && '請點選要轉化為彩虹炸彈的糖果 ✨'}
+            {activeBooster === 'color_bomb' && '請點選要轉化為彩光糖的糖果 ✨'}
             {activeBooster === 'free_swap' && '請先後點擊要交換的兩顆相鄰糖果 🔄'}
           </span>
           <button
